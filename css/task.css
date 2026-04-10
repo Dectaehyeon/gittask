@@ -14,3 +14,12 @@ h1 {
 h2 {
     color: #2b860d;
 }
+
+img{
+	width= 700px;
+	margin-top= 20px;
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	border-radius: 10px;
+}
